@@ -2,10 +2,191 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Mi primera web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olas de Aire - Limpieza de Minisplits</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <style>
+    /* FUENTES Y COLORES */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffffff;
+      color: #001f3f;
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      color: #001f3f;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ENCABEZADO */
+    header {
+      background-color: #f4e6c8;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header img {
+      max-width: 220px;
+    }
+
+    /* SECCIONES */
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    /* PROMOCIONES TIPO TARJETA */
+    .promo-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .promo-card {
+      background-color: #001f3f;
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 25px;
+      min-width: 250px;
+      flex: 1 1 250px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .promo-card h2 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      color: #f4e6c8;
+    }
+
+    .promo-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .promo-card li {
+      margin-bottom: 10px;
+    }
+
+    /* BOTÓN WHATSAPP */
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 50px;
+      margin-top: 25px;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe5d;
+    }
+
+    /* SECCION CONTACTO */
+    .contact {
+      background-color: #f4e6c8;
+      padding: 30px 20px;
+      border-radius: 12px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-weight: 600;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #001f3f;
+      color: #f4e6c8;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.95em;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      .promo-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>¡Hola, mundo!</h1>
-  <p>Mi primera página publicada en GitHub Pages 😎</p>
+
+  <!-- ENCABEZADO CON LOGO -->
+  <header>
+    <img src="logo.png" alt="Olas de Aire - Logo">
+  </header>
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="section">
+    <h1>Limpieza profesional de aires acondicionados minisplit</h1>
+    <p>En <strong>Olas de Aire</strong> ofrecemos limpieza profesional y confiable para tus minisplits, convencionales o inverter, ajustándonos a tu presupuesto y ofreciendo siempre el mejor servicio.</p>
+  </section>
+
+  <!-- PROMOCIONES -->
+  <section class="section">
+    <h1>Promoción del mes de agosto 🌞</h1>
+    <div class="promo-container">
+      <div class="promo-card">
+        <h2>1 Aire Acondicionado</h2>
+        <ul>
+          <li>12,000 BTU (1 tonelada)</li>
+          <li>Convencional o Inverter</li>
+          <li><strong>$400 MXN</strong></li>
+        </ul>
+      </div>
+      <div class="promo-card">
+        <h2>2 Aires Acondicionados</h2>
+        <ul>
+          <li>Convencional o Inverter</li>
+          <li><strong>$700 MXN</strong></li>
+        </ul>
+      </div>
+    </div>
+    <a class="whatsapp-btn" href="https://wa.me/529841668809" target="_blank">
+      Cotiza por WhatsApp
+    </a>
+  </section>
+
+  <!-- SECCIÓN CONTACTO -->
+  <section class="section contact">
+    <p>Servicio a todo <strong>Playa del Carmen</strong></p>
+    <p>Aires de mayor BTU o toneladas, cotiza tu precio en Whatsapp. Nos ajustamos a tu presupuesto y siempre ofrecemos el mejor servicio. En <strong>Olas de Aire</strong> creemos en las oportunidades 🌊</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Olas de Aire - Todos los derechos reservados
+  </footer>
+
 </body>
 </html>
